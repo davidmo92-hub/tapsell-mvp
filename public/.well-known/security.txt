@@ -1,4 +1,4 @@
-Contact: mailto:security@tapsell.example
+﻿Contact: mailto:security@tapsell.example
 Preferred-Languages: en
 Expires: 2026-12-31T23:59:59Z
 Canonical: https://tapsell.example/.well-known/security.txt
